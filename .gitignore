@@ -1,0 +1,12 @@
+touch .gitignore
+```
+
+Then open it and paste this:
+```
+node_modules/
+*/node_modules/
+.env
+*/.env
+frontend/build/
+frontend/dist/
+.DS_Store
