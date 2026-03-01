@@ -147,30 +147,7 @@ FRONTEND SCRIPTS (React - Create React App)
   The page will reload automatically when you make changes.
   Lint errors will appear in the console.
 
-  npm test
-  --------
-  Launches the test runner in interactive watch mode.
 
-  npm run build
-  -------------
-  Builds the app for production into the build/ folder.
-  React is bundled in production mode and optimized for best performance.
-  The build is minified and filenames include hashes.
-  Your app is ready to be deployed after this command.
-
-  npm run eject
-  -------------
-  NOTE: This is a one-way operation. Once you eject, you cannot go back!
-  Ejects the build tool configuration (webpack, Babel, ESLint, etc.)
-  into your project for full manual control.
-  Only use this if you need advanced custom configuration.
-
-  USEFUL LINKS:
-    - Create React App Docs  : https://facebook.github.io/create-react-app/docs/getting-started
-    - React Documentation    : https://reactjs.org/
-    - Code Splitting         : https://facebook.github.io/create-react-app/docs/code-splitting
-    - Deployment Guide       : https://facebook.github.io/create-react-app/docs/deployment
-    - Troubleshooting        : https://facebook.github.io/create-react-app/docs/troubleshooting
 
 --------------------------------------------------------------------------------
 API ENDPOINTS
@@ -243,7 +220,7 @@ DEMO VIDEO
     - Feature explanation
     - Error handling demonstration
 
-  Demo Link: [Add your demo link here]
+
 
 --------------------------------------------------------------------------------
 CONCLUSION
